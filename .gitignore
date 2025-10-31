@@ -1,0 +1,23 @@
+# PlatformIO
+.pio/
+.vscode/
+.idea/
+
+# Build artifacts
+*.elf
+*.bin
+*.hex
+*.map
+
+# Dependencies
+lib/FreeRTOS/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+

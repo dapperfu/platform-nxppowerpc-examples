@@ -25,6 +25,12 @@ This repository contains example projects for the NXP PowerPC VLE PlatformIO pla
    git clone https://github.com/dapperfu/platform-nxppowerpc-examples.git
    cd platform-nxppowerpc-examples
    ```
+   
+   Or using SSH:
+   ```bash
+   git clone git@github.com:dapperfu/platform-nxppowerpc-examples.git
+   cd platform-nxppowerpc-examples
+   ```
 
 ## Examples
 
@@ -80,10 +86,14 @@ Apache License 2.0 - same as the platform repository
 ## Repository Structure
 
 - **Platform Repository**: [platform-nxppowerpc](https://github.com/dapperfu/platform-nxppowerpc)
+  - SSH: `git@github.com:dapperfu/platform-nxppowerpc.git`
+  - HTTPS: `https://github.com/dapperfu/platform-nxppowerpc.git`
   - Contains platform definition, builders, board configurations
   - Pure platform code only
 
 - **Examples Repository**: [platform-nxppowerpc-examples](https://github.com/dapperfu/platform-nxppowerpc-examples) (this repo)
+  - SSH: `git@github.com:dapperfu/platform-nxppowerpc-examples.git`
+  - HTTPS: `https://github.com/dapperfu/platform-nxppowerpc-examples.git`
   - Contains example projects and demonstrations
   - References the platform repository
 

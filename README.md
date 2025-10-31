@@ -10,10 +10,19 @@ This repository contains example projects for the NXP PowerPC VLE PlatformIO pla
 
 ## Installation
 
+**IMPORTANT:** You must install the platform first before building examples.
+
 1. Install the platform from the main repository:
    ```bash
    pio platform install https://github.com/dapperfu/platform-nxppowerpc.git
    ```
+   
+   Verify installation:
+   ```bash
+   pio boards nxppowerpc
+   ```
+   
+   You should see available boards listed (mpc5744p, mpc5748g, etc.).
    
    Or for local development:
    ```bash
